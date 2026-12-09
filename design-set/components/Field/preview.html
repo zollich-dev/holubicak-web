@@ -1,0 +1,10 @@
+<!-- @dsCard group="Formuláře" height=250 subtitle="Pole s popiskem a chybou" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Mulish:wght@400;700;800&display=swap"></head><body style="margin:0;background:var(--surface)">
+<div id="r" class="hl-root" style="padding:24px"></div>
+<script>
+var H=window.React.createElement,C=window.Holubicak;
+function App(){return H("div",{style:{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:24}},
+ H(C.Field,{label:"E-mail",type:"email",placeholder:"jmeno@example.cz",hint:"Odpovíme co nejdřív."}),
+ H(C.Field,{label:"Jméno",defaultValue:"",error:"Vyplň prosím jméno."}));}
+window.ReactDOM.createRoot(document.getElementById("r")).render(App());
+</script></body></html>

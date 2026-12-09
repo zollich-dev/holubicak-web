@@ -1,0 +1,12 @@
+<!-- @dsCard group="Akce" height=250 subtitle="Primární, sekundární, ghost" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Mulish:wght@400;700;800&display=swap"></head><body style="margin:0;background:var(--surface)">
+<div id="r" class="hl-root" style="padding:24px"></div>
+<script>
+var H=window.React.createElement,C=window.Holubicak;
+function App(){var row={display:"flex",gap:16,flexWrap:"wrap",alignItems:"center",marginBottom:20};
+return H("div",null,
+ H("div",{style:row},H(C.Button,null,"Zobrazit stezku"),H(C.Button,{variant:"secondary"},"Kontakt"),H(C.Button,{variant:"ghost"},"Více info"),H(C.Button,{disabled:true},"Nedostupné")),
+ H("div",{style:row},H(C.Button,{size:"sm"},"Malé"),H(C.Button,{size:"lg"},"Velké"),H(C.Button,{square:true,ariaLabel:"Další"},"\u2192")),
+ H("div",{className:"hl-forest",style:{padding:20,borderRadius:8}},H("div",{style:{display:"flex",gap:16,flexWrap:"wrap"}},H(C.Button,null,"Zobrazit stezku"),H(C.Button,{variant:"ghost"},"Více info"))));}
+window.ReactDOM.createRoot(document.getElementById("r")).render(App());
+</script></body></html>

@@ -1,0 +1,613 @@
+{
+  "manifestVersion": 3,
+  "name": "Holubičák",
+  "namespace": "Holubicak",
+  "files": [
+    "assets/Ikony-svetle/README.md",
+    "assets/Ikony/README.md",
+    "assets/Loga/README.md",
+    "components/Button/README.md",
+    "components/Card/README.md",
+    "components/Field/README.md",
+    "components/Hero/README.md",
+    "components/Nadpisy/README.md",
+    "components/Navbar/README.md",
+    "components/Notice/README.md",
+    "components/Tag/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Akce",
+      "summary": "Tlačítko akce: jedna hlavní výzva na obrazovku."
+    },
+    {
+      "name": "Tag",
+      "group": "Akce",
+      "summary": "Štítek pro kategorii nebo sezónu: malé verzálky v pilulce."
+    },
+    {
+      "name": "Card",
+      "group": "Obsah",
+      "summary": "Karta článku, aktuality nebo odznaku: obrázek nahoře, nadpisek (label), titulek v display písmu, krátký text a meta řádek."
+    },
+    {
+      "name": "Navbar",
+      "group": "Navigace",
+      "summary": "Hlavní lišta webu: logo a název vlevo, odkazy uprostřed, jedna výzva vpravo."
+    },
+    {
+      "name": "Hero",
+      "group": "Sekce",
+      "summary": "Úvodní sekce rozdělená na dvě poloviny jako webová inspirace: vlevo bílý panel s nadpiskem, titulkem display-lg a výzvou, vpravo tmavá forest plocha s odznakem…"
+    },
+    {
+      "name": "Field",
+      "group": "Formuláře",
+      "summary": "Textové pole s viditelným popiskem nad polem."
+    },
+    {
+      "name": "Notice",
+      "group": "Formuláře",
+      "summary": "Upozornění na stránce nebo pod formulářem: barevné pozadí *-tint, vždy slovo (Hotovo, Info, Pozor, Chyba) před textem, takže barva neposkytuje význam sama."
+    },
+    {
+      "name": "Nadpisy",
+      "group": "Typografie",
+      "summary": "Porovnání tří variant nadpisů: výchozí patkový Abril Fatface, bezpatkový Rubik 700 a sportovní Barlow Condensed 700 verzálky."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Loga",
+      "tile": "l",
+      "order": [
+        "holub-profil.png",
+        "holub-silueta.svg",
+        "holub-lukem-zlatem.png",
+        "odznak-indian.png",
+        "odznak-permanentni-holub.jpg",
+        "odznak-jaro.jpg",
+        "odznak-podzim.png",
+        "odznak-zima.jpg"
+      ],
+      "files": [
+        {
+          "path": "assets/Loga/holub-profil.png",
+          "id": "30996adfc22b8bfacbb475f697fedbb9"
+        },
+        {
+          "path": "assets/Loga/holub-silueta.svg",
+          "id": "5bb93aed57f30e07ea22bb4e6adfad64"
+        },
+        {
+          "path": "assets/Loga/holub-lukem-zlatem.png",
+          "id": "c4c370e0e6bc76ac27807235fa692726"
+        },
+        {
+          "path": "assets/Loga/odznak-indian.png",
+          "id": "8bec4dec570146418822f2d57ff25109"
+        },
+        {
+          "path": "assets/Loga/odznak-permanentni-holub.jpg",
+          "id": "27a123613f2e00a9c6ced4339babd175"
+        },
+        {
+          "path": "assets/Loga/odznak-jaro.jpg",
+          "id": "afedf4a8744b258deac2d29127f257cc"
+        },
+        {
+          "path": "assets/Loga/odznak-podzim.png",
+          "id": "d1e94d7014c1a51022b304c90d53a66a"
+        },
+        {
+          "path": "assets/Loga/odznak-zima.jpg",
+          "id": "36c6cbacca64f5daf8a32f28bd0dad4d"
+        }
+      ]
+    },
+    {
+      "name": "Ikony",
+      "tile": "xs",
+      "order": [
+        "terc.svg",
+        "sip.svg",
+        "luk.svg",
+        "toulec.svg",
+        "zavody.svg",
+        "registrace.svg",
+        "stezka.svg",
+        "misto.svg",
+        "kalendar.svg",
+        "jelen.svg",
+        "strom.svg",
+        "holub-capice.svg",
+        "holubi.svg",
+        "stopky.svg",
+        "vysledky.svg",
+        "kontakt.svg",
+        "pravidla.svg",
+        "cenik.svg",
+        "sipka-vpravo.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ikony/terc.svg",
+          "id": "e8fd0cf9a511328908bad84518729c86"
+        },
+        {
+          "path": "assets/Ikony/sip.svg",
+          "id": "91a195888c9f024fcc0b21a937c040ea"
+        },
+        {
+          "path": "assets/Ikony/luk.svg",
+          "id": "0da40a996ae8334a878a17ececca60bd"
+        },
+        {
+          "path": "assets/Ikony/toulec.svg",
+          "id": "5f615d193552ea3d9ca628a53227a63d"
+        },
+        {
+          "path": "assets/Ikony/zavody.svg",
+          "id": "98a1ca2c59ebac8d5e6a39346e8f69cf"
+        },
+        {
+          "path": "assets/Ikony/registrace.svg",
+          "id": "4ce6cc5f4444657f1c5c90ddd450008d"
+        },
+        {
+          "path": "assets/Ikony/stezka.svg",
+          "id": "fd3bf6627fdb7d4412809cbe5d8787c2"
+        },
+        {
+          "path": "assets/Ikony/misto.svg",
+          "id": "1bba28e93981c47b8631b7221caa148e"
+        },
+        {
+          "path": "assets/Ikony/kalendar.svg",
+          "id": "6efb9307efe7109759e1b1b91fde26dd"
+        },
+        {
+          "path": "assets/Ikony/jelen.svg",
+          "id": "96a130e19d92459bd562224199141bfc"
+        },
+        {
+          "path": "assets/Ikony/strom.svg",
+          "id": "016756e6d95be04038881ffaf16a2d96"
+        },
+        {
+          "path": "assets/Ikony/holub-capice.svg",
+          "id": "82130a2aba283fd15f7ea251df010ee6"
+        },
+        {
+          "path": "assets/Ikony/holubi.svg",
+          "id": "8d69b6ecb7d3f7d2cedc1f2ea35d5887"
+        },
+        {
+          "path": "assets/Ikony/stopky.svg",
+          "id": "121a628abe98e6fb776753b9c426d386"
+        },
+        {
+          "path": "assets/Ikony/vysledky.svg",
+          "id": "bc03a2b127052b64d6c82d33b87f23c6"
+        },
+        {
+          "path": "assets/Ikony/kontakt.svg",
+          "id": "1c18fd04750e593fa65c2b2286b1d64d"
+        },
+        {
+          "path": "assets/Ikony/pravidla.svg",
+          "id": "67fd570ce2048456efac2a6d08be1759"
+        },
+        {
+          "path": "assets/Ikony/cenik.svg",
+          "id": "18ae6b64e7b7b786adf03e90c79f95b4"
+        },
+        {
+          "path": "assets/Ikony/sipka-vpravo.svg",
+          "id": "197b54edd660809e59e5a224b7814cf2"
+        }
+      ]
+    },
+    {
+      "name": "Ikony-svetle",
+      "tile": "xs",
+      "order": [
+        "terc-svetla.svg",
+        "sip-svetla.svg",
+        "luk-svetla.svg",
+        "toulec-svetla.svg",
+        "zavody-svetla.svg",
+        "registrace-svetla.svg",
+        "stezka-svetla.svg",
+        "misto-svetla.svg",
+        "kalendar-svetla.svg",
+        "jelen-svetla.svg",
+        "strom-svetla.svg",
+        "holub-capice-svetla.svg",
+        "holubi-svetla.svg",
+        "stopky-svetla.svg",
+        "vysledky-svetla.svg",
+        "kontakt-svetla.svg",
+        "pravidla-svetla.svg",
+        "cenik-svetla.svg",
+        "sipka-vpravo-svetla.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ikony-svetle/terc-svetla.svg",
+          "id": "2d8a9c1117fcb0c88d192af09735b651"
+        },
+        {
+          "path": "assets/Ikony-svetle/sip-svetla.svg",
+          "id": "cf7e9534a1b011837759cdc467ffd54a"
+        },
+        {
+          "path": "assets/Ikony-svetle/luk-svetla.svg",
+          "id": "4b21e8e7b54a521caf202bebb6ad5f56"
+        },
+        {
+          "path": "assets/Ikony-svetle/toulec-svetla.svg",
+          "id": "7918a5833c230820baad12665d2e1d02"
+        },
+        {
+          "path": "assets/Ikony-svetle/zavody-svetla.svg",
+          "id": "c9f427a55421ae2956ee5bbfa52ae4fc"
+        },
+        {
+          "path": "assets/Ikony-svetle/registrace-svetla.svg",
+          "id": "a1e2edff82d8964cc1db60ebaeb642c0"
+        },
+        {
+          "path": "assets/Ikony-svetle/stezka-svetla.svg",
+          "id": "66ed50c7dcd3fb802d862967a85913be"
+        },
+        {
+          "path": "assets/Ikony-svetle/misto-svetla.svg",
+          "id": "c8e3a97a2478d089cf740a91694f1ab8"
+        },
+        {
+          "path": "assets/Ikony-svetle/kalendar-svetla.svg",
+          "id": "d3d56aac950d31913d95161784eeede8"
+        },
+        {
+          "path": "assets/Ikony-svetle/jelen-svetla.svg",
+          "id": "72f551bdc7f242be27086e66fc9d8a4e"
+        },
+        {
+          "path": "assets/Ikony-svetle/strom-svetla.svg",
+          "id": "a0792487276164bd63c097dcdd2e51fd"
+        },
+        {
+          "path": "assets/Ikony-svetle/holub-capice-svetla.svg",
+          "id": "a8158d893f03dfaaa6a9ed51ec849559"
+        },
+        {
+          "path": "assets/Ikony-svetle/holubi-svetla.svg",
+          "id": "1a94b01831491dd7f13a5696beef99a6"
+        },
+        {
+          "path": "assets/Ikony-svetle/stopky-svetla.svg",
+          "id": "20800f8542ffe88aa08eeb392553fddb"
+        },
+        {
+          "path": "assets/Ikony-svetle/vysledky-svetla.svg",
+          "id": "22e22f37882dc95bf6f5499f7c531770"
+        },
+        {
+          "path": "assets/Ikony-svetle/kontakt-svetla.svg",
+          "id": "6812f51ac633097bd90cd6d77bcd4de2"
+        },
+        {
+          "path": "assets/Ikony-svetle/pravidla-svetla.svg",
+          "id": "b838e7862b2a2a408585ed4cd6415578"
+        },
+        {
+          "path": "assets/Ikony-svetle/cenik-svetla.svg",
+          "id": "2e08ce55d33d76ac3941913f7319393c"
+        },
+        {
+          "path": "assets/Ikony-svetle/sipka-vpravo-svetla.svg",
+          "id": "d6ccb1a88444ec2e57f90344af79b042"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Ikony-svetle/cenik-svetla.svg": {
+        "store": "blob",
+        "id": "2e08ce55d33d76ac3941913f7319393c",
+        "bytes": 302,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/holub-capice-svetla.svg": {
+        "store": "blob",
+        "id": "a8158d893f03dfaaa6a9ed51ec849559",
+        "bytes": 708,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/holubi-svetla.svg": {
+        "store": "blob",
+        "id": "1a94b01831491dd7f13a5696beef99a6",
+        "bytes": 1624,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/jelen-svetla.svg": {
+        "store": "blob",
+        "id": "72f551bdc7f242be27086e66fc9d8a4e",
+        "bytes": 313,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/kalendar-svetla.svg": {
+        "store": "blob",
+        "id": "d3d56aac950d31913d95161784eeede8",
+        "bytes": 278,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/kontakt-svetla.svg": {
+        "store": "blob",
+        "id": "6812f51ac633097bd90cd6d77bcd4de2",
+        "bytes": 269,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/luk-svetla.svg": {
+        "store": "blob",
+        "id": "4b21e8e7b54a521caf202bebb6ad5f56",
+        "bytes": 318,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/misto-svetla.svg": {
+        "store": "blob",
+        "id": "c8e3a97a2478d089cf740a91694f1ab8",
+        "bytes": 292,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/pravidla-svetla.svg": {
+        "store": "blob",
+        "id": "b838e7862b2a2a408585ed4cd6415578",
+        "bytes": 259,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/registrace-svetla.svg": {
+        "store": "blob",
+        "id": "a1e2edff82d8964cc1db60ebaeb642c0",
+        "bytes": 322,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/sip-svetla.svg": {
+        "store": "blob",
+        "id": "cf7e9534a1b011837759cdc467ffd54a",
+        "bytes": 274,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/sipka-vpravo-svetla.svg": {
+        "store": "blob",
+        "id": "d6ccb1a88444ec2e57f90344af79b042",
+        "bytes": 223,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/stezka-svetla.svg": {
+        "store": "blob",
+        "id": "66ed50c7dcd3fb802d862967a85913be",
+        "bytes": 352,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/stopky-svetla.svg": {
+        "store": "blob",
+        "id": "20800f8542ffe88aa08eeb392553fddb",
+        "bytes": 266,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/strom-svetla.svg": {
+        "store": "blob",
+        "id": "a0792487276164bd63c097dcdd2e51fd",
+        "bytes": 256,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/terc-svetla.svg": {
+        "store": "blob",
+        "id": "2d8a9c1117fcb0c88d192af09735b651",
+        "bytes": 321,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/toulec-svetla.svg": {
+        "store": "blob",
+        "id": "7918a5833c230820baad12665d2e1d02",
+        "bytes": 343,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/vysledky-svetla.svg": {
+        "store": "blob",
+        "id": "22e22f37882dc95bf6f5499f7c531770",
+        "bytes": 265,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony-svetle/zavody-svetla.svg": {
+        "store": "blob",
+        "id": "c9f427a55421ae2956ee5bbfa52ae4fc",
+        "bytes": 359,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/cenik.svg": {
+        "store": "blob",
+        "id": "18ae6b64e7b7b786adf03e90c79f95b4",
+        "bytes": 302,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/holub-capice.svg": {
+        "store": "blob",
+        "id": "82130a2aba283fd15f7ea251df010ee6",
+        "bytes": 708,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/holubi.svg": {
+        "store": "blob",
+        "id": "8d69b6ecb7d3f7d2cedc1f2ea35d5887",
+        "bytes": 1624,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/jelen.svg": {
+        "store": "blob",
+        "id": "96a130e19d92459bd562224199141bfc",
+        "bytes": 313,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/kalendar.svg": {
+        "store": "blob",
+        "id": "6efb9307efe7109759e1b1b91fde26dd",
+        "bytes": 278,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/kontakt.svg": {
+        "store": "blob",
+        "id": "1c18fd04750e593fa65c2b2286b1d64d",
+        "bytes": 269,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/luk.svg": {
+        "store": "blob",
+        "id": "0da40a996ae8334a878a17ececca60bd",
+        "bytes": 318,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/misto.svg": {
+        "store": "blob",
+        "id": "1bba28e93981c47b8631b7221caa148e",
+        "bytes": 292,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/pravidla.svg": {
+        "store": "blob",
+        "id": "67fd570ce2048456efac2a6d08be1759",
+        "bytes": 259,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/registrace.svg": {
+        "store": "blob",
+        "id": "4ce6cc5f4444657f1c5c90ddd450008d",
+        "bytes": 322,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/sip.svg": {
+        "store": "blob",
+        "id": "91a195888c9f024fcc0b21a937c040ea",
+        "bytes": 274,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/sipka-vpravo.svg": {
+        "store": "blob",
+        "id": "197b54edd660809e59e5a224b7814cf2",
+        "bytes": 223,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/stezka.svg": {
+        "store": "blob",
+        "id": "fd3bf6627fdb7d4412809cbe5d8787c2",
+        "bytes": 352,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/stopky.svg": {
+        "store": "blob",
+        "id": "121a628abe98e6fb776753b9c426d386",
+        "bytes": 266,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/strom.svg": {
+        "store": "blob",
+        "id": "016756e6d95be04038881ffaf16a2d96",
+        "bytes": 256,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/terc.svg": {
+        "store": "blob",
+        "id": "e8fd0cf9a511328908bad84518729c86",
+        "bytes": 321,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/toulec.svg": {
+        "store": "blob",
+        "id": "5f615d193552ea3d9ca628a53227a63d",
+        "bytes": 343,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/vysledky.svg": {
+        "store": "blob",
+        "id": "bc03a2b127052b64d6c82d33b87f23c6",
+        "bytes": 265,
+        "type": "image/svg+xml"
+      },
+      "assets/Ikony/zavody.svg": {
+        "store": "blob",
+        "id": "98a1ca2c59ebac8d5e6a39346e8f69cf",
+        "bytes": 359,
+        "type": "image/svg+xml"
+      },
+      "assets/Loga/holub-lukem-zlatem.png": {
+        "store": "blob",
+        "id": "c4c370e0e6bc76ac27807235fa692726",
+        "bytes": 180914,
+        "type": "image/png"
+      },
+      "assets/Loga/holub-profil.png": {
+        "store": "blob",
+        "id": "30996adfc22b8bfacbb475f697fedbb9",
+        "bytes": 74568,
+        "type": "image/png"
+      },
+      "assets/Loga/holub-silueta.svg": {
+        "store": "blob",
+        "id": "5bb93aed57f30e07ea22bb4e6adfad64",
+        "bytes": 54023,
+        "type": "image/svg+xml"
+      },
+      "assets/Loga/odznak-indian.png": {
+        "store": "blob",
+        "id": "8bec4dec570146418822f2d57ff25109",
+        "bytes": 748954,
+        "type": "image/png"
+      },
+      "assets/Loga/odznak-jaro.jpg": {
+        "store": "blob",
+        "id": "afedf4a8744b258deac2d29127f257cc",
+        "bytes": 164164,
+        "type": "image/jpeg"
+      },
+      "assets/Loga/odznak-permanentni-holub.jpg": {
+        "store": "blob",
+        "id": "27a123613f2e00a9c6ced4339babd175",
+        "bytes": 17580,
+        "type": "image/jpeg"
+      },
+      "assets/Loga/odznak-podzim.png": {
+        "store": "blob",
+        "id": "d1e94d7014c1a51022b304c90d53a66a",
+        "bytes": 88145,
+        "type": "image/png"
+      },
+      "assets/Loga/odznak-zima.jpg": {
+        "store": "blob",
+        "id": "36c6cbacca64f5daf8a32f28bd0dad4d",
+        "bytes": 31577,
+        "type": "image/jpeg"
+      }
+    },
+    "blobBytesUsed": 1374613
+  }
+}

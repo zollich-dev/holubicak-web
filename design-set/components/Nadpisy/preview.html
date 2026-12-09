@@ -1,0 +1,20 @@
+<!-- @dsCard group="Typografie" height=560 subtitle="Patkové vs. bezpatkové nadpisy" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barlow+Condensed:wght@700&family=Mulish:wght@400;700;800&family=Rubik:wght@700&display=swap">
+<style>
+body{margin:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:24px}
+.c{background:var(--surface-raised);border-radius:8px;box-shadow:var(--shadow-card);padding:24px;display:flex;flex-direction:column;gap:12px}
+.k{font-size:13px;line-height:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf-text)}
+.n{font-size:13px;line-height:20px;color:var(--ink-muted);margin:0}
+.h1{margin:0;font-size:44px;line-height:50px;color:var(--ink)}
+.h2{margin:0;font-size:24px;line-height:32px;color:var(--ink)}
+.t{font-size:15px;line-height:24px;color:var(--ink-muted);margin:0}
+.a .h1,.a .h2{font-family:var(--font-display);font-weight:400}
+.b .h1,.b .h2{font-family:var(--font-display-sans);font-weight:700;letter-spacing:-.01em}
+.s .h1,.s .h2{font-family:var(--font-display-sport);font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.s .h1{font-size:52px;line-height:54px}.s .h2{font-size:28px;line-height:32px}
+</style></head><body><div class="g">
+<div class="c a"><span class="k">Výchozí · Abril Fatface</span><h1 class="h1">Dobří holubi se vracejí!</h1><h2 class="h2">Řeka, čáp, žába, úl</h2><p class="t">Patková, plakátová; nejblíž písmu v logu.</p><p class="n">Token: <code>display</code></p></div>
+<div class="c b"><span class="k">Doporučená bezpatková · Rubik 700</span><h1 class="h1">Dobří holubi se vracejí!</h1><h2 class="h2">Řeka, čáp, žába, úl</h2><p class="t">Kulatější, přátelská, snadno čitelná v malých velikostech.</p><p class="n">Token: <code>display-sans</code>, <code>data-display="sans"</code></p></div>
+<div class="c s"><span class="k">Sportovní · Barlow Condensed 700</span><h1 class="h1">Dobří holubi se vracejí!</h1><h2 class="h2">Řeka, čáp, žába, úl</h2><p class="t">Úzká verzálková, závodní a „startovní“; jen krátké nadpisy.</p><p class="n">Token: <code>display-sport</code>, <code>data-display="sport"</code></p></div>
+</div></body></html>

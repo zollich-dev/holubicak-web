@@ -1,0 +1,229 @@
+/* Holubičák — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #fbfaf2; /* Základ stránky; pozadí těla webu. Na něm `ink`, `ink-muted`, `leaf-text`. */
+  --surface-raised: #ffffff; /* Karty, formulářová pole, navigační lišta. Na něm `ink`, `ink-muted`, `leaf-text`. */
+  --surface-sunken: #eef3df; /* Střídavé sekce, vnořené bloky, pozadí pod kartami (světle limetková). Na něm `ink`, `ink-muted`. */
+  --forest: #12382a; /* Tmavě zelená „lesní“ sekce, patička, hero s fotkou. Text na ní jen `on-forest`, `on-forest-muted`, `amber`, `lime`. */
+  --ink: #14281f; /* Hlavní text a nadpisy na `surface`, `surface-raised`, `surface-sunken`; tmavý text na `amber`, `lime` a `leaf`. */
+  --ink-muted: #465850; /* Doplňkový text, popisky, metadata na `surface`, `surface-raised`, `surface-sunken`. */
+  --on-forest: #fbfaf2; /* Text a ikony na `forest`. */
+  --on-forest-muted: #c3d3c4; /* Doplňkový text na `forest`. */
+  --line: #d5dcc4; /* Jemné oddělovače a okraje karet; dekor, ne nositel významu. */
+  --line-strong: #7d8f7a; /* Okraje polí formuláře a ovládacích prvků (3:1 vůči `surface-raised`). */
+  --leaf: #409820; /* Značková zelená z textu v logu. Výplně tlačítek, odznaků a velké plochy; text na ní `on-leaf`. Jako malý text na světlém pozadí NE (použij `leaf-text`). */
+  --on-leaf: #0d2216; /* Text a ikony na `leaf`. */
+  --leaf-text: #2b7a10; /* Zelený text, odkazy a ikony na `surface`, `surface-raised`, `surface-sunken` (4,5:1). V tmavém tématu světlejší. */
+  --lime: #b9ce1f; /* Limetkový akcent ze stínu písmen v logu: zvýraznění, podtržení, pozadí štítků. Text na ní `on-lime`. */
+  --on-lime: #14281f; /* Text na `lime`. */
+  --amber: #f2b753; /* Jantarová výzva k akci (tlačítka, šipky karuselu, zvýrazněné číslo) podle webové inspirace. Text na ní `on-amber`. */
+  --on-amber: #14281f; /* Text a ikony na `amber`. */
+  --orange: #d88d32; /* Teplá oranžová z toulce a luku; jen ilustrace a dekor (pod 3:1 na světlém pozadí), nikdy text ani ikona nesoucí význam. */
+  --bark: #732e00; /* Hnědá z bot a pytle; ilustrace a dekor. V tmavém tématu světlá, aby se dala použít jako výplň. */
+  --slate: #48575a; /* Břidlicová šeď z peří holuba; ilustrace, stíny, neutrální výplně. Ne malý text na světlém pozadí. */
+  --stone: #a3a8a8; /* Světlá šeď ze křídla holuba; neaktivní prvky a dekor. Ne text. */
+  --focus: #0f5fa8; /* Obrys focusu (2px solid, offset 2px) na světlých površích `surface`, `surface-raised`, `surface-sunken` (≥3:1). */
+  --focus-inverse: #f2b753; /* Obrys focusu na tmavé `forest` a na fotkách s tmavým překryvem (≥3:1). */
+  --success: #2b7a10; /* Text a ikona úspěchu na `surface` a na `success-tint`; vždy s ikonou nebo slovem. */
+  --success-tint: #e4f2d6; /* Pozadí zprávy o úspěchu; na něm `ink` a `success`. */
+  --danger: #b3361b; /* Chyba, rušení: text a ikona na `surface` a `danger-tint`; vždy se slovem nebo ikonou, ne jen barvou. */
+  --danger-tint: #fbe5df; /* Pozadí chybové zprávy; na něm `ink` a `danger`. */
+  --warning: #8a5300; /* Upozornění: tmavě jantarový text a ikona na `surface` a `warning-tint`; vždy se slovem nebo ikonou. */
+  --warning-tint: #fdeccb; /* Pozadí upozornění; na něm `ink` a `warning`. */
+  --info: #1d6783; /* Informace: text a ikona na `surface` a `info-tint`; vždy se slovem nebo ikonou. */
+  --info-tint: #dff0f6; /* Pozadí informační zprávy; na něm `ink` a `info`. */
+  --season-jaro: #f6c1d1; /* Sezónní pozadí odznaku a banneru – jaro (tulipány, jemná růžová). Text na něm `on-season`. */
+  --season-leto: #cfe58a; /* Sezónní – léto (travnatá zelená). Text na ní `on-season`. */
+  --season-podzim: #f0a43a; /* Sezónní – podzim (javorová oranžová). Text na ní `on-season`. */
+  --season-zima: #9fe0e3; /* Sezónní – zima (ledová tyrkysová). Text na ní `on-season`. */
+  --on-season: #14281f; /* Text na `season-jaro`, `season-leto`, `season-podzim`, `season-zima` v obou tématech. */
+  --shadow-card: 0 2px 6px rgba(18,56,42,0.08), 0 10px 24px rgba(18,56,42,0.08); /* Karty v klidu; jemný stín pod bílou kartou. */
+  --shadow-lift: 0 6px 12px rgba(18,56,42,0.12), 0 24px 48px rgba(18,56,42,0.18); /* Hover karty, vyskakovací panely, hero panel přes fotku (jako v referenčním webu). */
+}
+[data-theme="les"] {
+  --surface: #0d2a20;
+  --surface-raised: #12382a;
+  --surface-sunken: #08201a;
+  --forest: #08201a;
+  --ink: #f4f1e2;
+  --ink-muted: #b5c6b8;
+  --on-forest: #f4f1e2;
+  --on-forest-muted: #b5c6b8;
+  --line: #2a5242;
+  --line-strong: #6f9482;
+  --leaf: #6dbd45;
+  --on-leaf: #0d2216;
+  --leaf-text: #9fd86a;
+  --lime: #c9de3a;
+  --on-lime: #0d2216;
+  --amber: #f2b753;
+  --on-amber: #14281f;
+  --orange: #e39a40;
+  --bark: #d9a373;
+  --slate: #9fb0b3;
+  --stone: #7f8c8c;
+  --focus: #7cc0f5;
+  --focus-inverse: #f2b753;
+  --success: #9fd86a;
+  --success-tint: #1c3d22;
+  --danger: #ff9d85;
+  --danger-tint: #4a2118;
+  --warning: #f2b753;
+  --warning-tint: #40300f;
+  --info: #7cc7e3;
+  --info-tint: #143a48;
+  --season-jaro: #f6c1d1;
+  --season-leto: #cfe58a;
+  --season-podzim: #f0a43a;
+  --season-zima: #9fe0e3;
+  --on-season: #14281f;
+  --shadow-card: 0 2px 6px rgba(0,0,0,0.4), 0 10px 24px rgba(0,0,0,0.35);
+  --shadow-lift: 0 6px 12px rgba(0,0,0,0.45), 0 24px 48px rgba(0,0,0,0.5);
+}
+:root {
+  --space-1: 4px; /* Mezera mezi ikonou a textem. */
+  --space-2: 8px; /* Těsné mezery uvnitř prvků, mezi štítky. */
+  --space-3: 12px; /* Vnitřní odsazení malých prvků, mezera mezi řádky formuláře. */
+  --space-4: 16px; /* Základní odsazení karet a polí; mezera mřížky. */
+  --space-6: 24px; /* Odsazení uvnitř karet, mezi odstavci. */
+  --space-8: 32px; /* Mezera mezi bloky uvnitř sekce. */
+  --space-12: 48px; /* Svislé odsazení kompaktních sekcí. */
+  --space-16: 64px; /* Svislé odsazení sekcí na mobilu. */
+  --space-24: 96px; /* Svislé odsazení sekcí na desktopu, vzduch kolem hero. */
+  --radius-sm: 4px; /* Štítky, malé prvky, pole formuláře. */
+  --radius-md: 8px; /* Tlačítka, karty, notifikace. */
+  --radius-lg: 16px; /* Velké karty, obrázky v hero, panely. */
+  --radius-round: 50%; /* Kruhové odznaky a avatary – kruh jako logo; použij na čtvercový prvek. */
+  --radius-pill: 999px; /* Pilulkové štítky a přepínače. */
+  --font-display: "Abril Fatface", "Playfair Display", Georgia, serif;
+  --font-sans: "Mulish", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display-sans: "Rubik", "Segoe UI", system-ui, sans-serif;
+  --font-display-sport: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --text-display-xl: 400 72px/78px var(--font-display); /* Hlavní nadpis úvodní stránky (hero). Česká diakritika (Ř, Č, Í) vyžaduje lineHeight ≥1.05. */
+  --text-display-lg: 400 56px/62px var(--font-display); /* Nadpis detailu článku nebo trati. */
+  --text-h1: 400 44px/50px var(--font-display); /* H1 běžných stránek. */
+  --text-h2: 400 32px/40px var(--font-display); /* Nadpisy sekcí. */
+  --text-h3: 400 24px/32px var(--font-display); /* Nadpisy karet a podsekcí. */
+  --text-display-xl-sans: 700 72px/78px var(--font-display-sans); /* Hlavní nadpis hero v bezpatkové variantě (Rubik 700). Přepínač: `data-display="sans"` na kořenovém elementu. */
+  --text-display-lg-sans: 700 56px/62px var(--font-display-sans); /* Nadpis detailu v bezpatkové variantě. */
+  --text-h1-sans: 700 44px/50px var(--font-display-sans); /* H1 v bezpatkové variantě. */
+  --text-h2-sans: 700 32px/40px var(--font-display-sans); /* Nadpisy sekcí v bezpatkové variantě. */
+  --text-h3-sans: 700 24px/32px var(--font-display-sans); /* Nadpisy karet v bezpatkové variantě. */
+  --text-lead: 400 20px/32px var(--font-sans); /* Úvodní odstavec pod nadpisem. */
+  --text-body: 400 17px/28px var(--font-sans); /* Základní text článků a popisů. */
+  --text-body-strong: 700 17px/28px var(--font-sans); /* Zvýrazněná slova v odstavci. */
+  --text-body-sm: 400 15px/24px var(--font-sans); /* Popisky karet, metadata, patička. */
+  --text-label: 800 13px/16px var(--font-sans); /* Nadpisky nad titulkem, štítky, tlačítka; psát VERZÁLKAMI. */
+  --text-caption: 400 13px/20px var(--font-sans); /* Popisky fotek a drobné poznámky. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 78px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 62px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: 44px;
+  line-height: 50px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.display-xl-sans {
+  font-family: var(--font-display-sans);
+  font-size: 72px;
+  line-height: 78px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.display-lg-sans {
+  font-family: var(--font-display-sans);
+  font-size: 56px;
+  line-height: 62px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.h1-sans {
+  font-family: var(--font-display-sans);
+  font-size: 44px;
+  line-height: 50px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.h2-sans {
+  font-family: var(--font-display-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.h3-sans {
+  font-family: var(--font-display-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-strong {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}

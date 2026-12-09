@@ -1,0 +1,82 @@
+/* Holubičák – komponenty. Vše přes tokeny z tokens.css; třídy s prefixem hl- */
+.hl-root{font-family:var(--font-sans);font-size:17px;line-height:28px;color:var(--ink);background:var(--surface)}
+.hl-root *,.hl-root *::before,.hl-root *::after{box-sizing:border-box}
+.hl-root :focus-visible,.hl-btn:focus-visible,.hl-link:focus-visible,.hl-field__input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.hl-forest{background:var(--forest);color:var(--on-forest)}
+.hl-forest :focus-visible{outline-color:var(--focus-inverse)}
+.hl-label{font-family:var(--font-sans);font-size:13px;line-height:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+/* Button */
+.hl-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:48px;padding:0 var(--space-6);border:2px solid transparent;border-radius:var(--radius-md);font-family:var(--font-sans);font-size:13px;line-height:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s,box-shadow .15s}
+.hl-btn--sm{min-height:40px;padding:0 var(--space-4)}
+.hl-btn--lg{min-height:56px;padding:0 var(--space-8)}
+.hl-btn--primary{background:var(--amber);color:var(--on-amber)}
+.hl-btn--primary:hover{box-shadow:var(--shadow-card);background:var(--lime)}
+.hl-btn--secondary{background:var(--forest);color:var(--on-forest)}
+.hl-btn--secondary:hover{box-shadow:var(--shadow-card);background:var(--leaf);color:var(--on-leaf)}
+.hl-btn--ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.hl-btn--ghost:hover{background:var(--surface-sunken)}
+.hl-forest .hl-btn--ghost{color:var(--on-forest);border-color:var(--on-forest)}
+.hl-forest .hl-btn--ghost:hover{background:rgba(255,255,255,.1)}
+.hl-btn[disabled],.hl-btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;box-shadow:none}
+.hl-btn--square{width:56px;min-height:56px;padding:0;border-radius:0}
+/* Tag */
+.hl-tag{display:inline-flex;align-items:center;gap:var(--space-1);padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-family:var(--font-sans);font-size:13px;line-height:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.hl-tag--leaf{background:var(--leaf);color:var(--on-leaf)}
+.hl-tag--lime{background:var(--lime);color:var(--on-lime)}
+.hl-tag--forest{background:var(--forest);color:var(--on-forest)}
+.hl-tag--neutral{background:var(--surface-sunken);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.hl-tag--jaro{background:var(--season-jaro);color:var(--on-season)}
+.hl-tag--leto{background:var(--season-leto);color:var(--on-season)}
+.hl-tag--podzim{background:var(--season-podzim);color:var(--on-season)}
+.hl-tag--zima{background:var(--season-zima);color:var(--on-season)}
+/* Card */
+.hl-card{display:flex;flex-direction:column;background:var(--surface-raised);border-radius:var(--radius-md);box-shadow:var(--shadow-card);overflow:hidden;color:var(--ink);transition:box-shadow .2s,transform .2s}
+.hl-card:hover{box-shadow:var(--shadow-lift);transform:translateY(-2px)}
+.hl-card__media{aspect-ratio:16/10;background:var(--surface-sunken);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hl-card__media img{width:100%;height:100%;object-fit:cover;display:block}
+.hl-card__media--contain img{width:auto;height:86%;aspect-ratio:1/1;object-fit:cover;border-radius:50%}
+.hl-card__body{padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-3);flex:1}
+.hl-card__kicker{color:var(--leaf-text)}
+.hl-card__title{margin:0;font-family:var(--font-display);font-weight:var(--display-weight,400);font-size:24px;line-height:32px;color:var(--ink)}
+.hl-card__text{margin:0;font-size:15px;line-height:24px;color:var(--ink-muted)}
+.hl-card__meta{margin-top:auto;font-size:13px;line-height:20px;color:var(--ink-muted)}
+/* Navbar */
+.hl-nav{display:flex;align-items:center;gap:var(--space-8);padding:var(--space-4) var(--space-8);background:var(--surface-raised);border-bottom:1px solid var(--line)}
+.hl-nav__brand{font-weight:var(--display-weight,400);display:flex;align-items:center;gap:var(--space-3);font-family:var(--font-display);font-size:24px;line-height:32px;color:var(--ink);text-decoration:none}
+.hl-nav__brand img{height:44px;width:auto;display:block}
+.hl-nav__links{display:flex;gap:var(--space-6);margin:0 auto 0 var(--space-4);padding:0;list-style:none}
+.hl-link{color:var(--ink);text-decoration:none;font-size:15px;line-height:24px;font-weight:700;padding:var(--space-1) 0;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 3px no-repeat;transition:background-size .2s}
+.hl-link:hover,.hl-link[aria-current="page"]{background-size:100% 3px}
+.hl-link--text{color:var(--leaf-text);text-decoration:underline;text-underline-offset:3px}
+/* Hero */
+.hl-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:420px;background:var(--surface-raised);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-lift)}
+.hl-hero__text{padding:var(--space-12) var(--space-12);display:flex;flex-direction:column;justify-content:center;gap:var(--space-4);align-items:flex-start}
+.hl-hero__kicker{color:var(--leaf-text)}
+.hl-hero__title{margin:0;font-family:var(--font-display);font-weight:var(--display-weight,400);font-size:56px;line-height:62px;color:var(--ink)}
+.hl-hero__lead{margin:0;font-size:20px;line-height:32px;color:var(--ink-muted);max-width:30ch}
+.hl-hero__actions{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-2)}
+.hl-hero__media{position:relative;background:var(--forest);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hl-hero__media img{max-width:78%;max-height:88%;width:auto;height:auto;display:block;border-radius:50%;aspect-ratio:1/1;object-fit:cover}
+.hl-hero__media--cover img{max-width:none;width:100%;height:100%;object-fit:cover;border-radius:0}
+/* Field */
+.hl-field{display:flex;flex-direction:column;gap:var(--space-2);max-width:420px}
+.hl-field__label{font-size:13px;line-height:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.hl-field__input{min-height:48px;padding:0 var(--space-4);font-family:var(--font-sans);font-size:17px;color:var(--ink);background:var(--surface-raised);border:2px solid var(--line-strong);border-radius:var(--radius-sm)}
+.hl-field__input::placeholder{color:var(--ink-muted)}
+.hl-field--error .hl-field__input{border-color:var(--danger)}
+.hl-field__hint{font-size:13px;line-height:20px;color:var(--ink-muted)}
+.hl-field__error{font-size:13px;line-height:20px;font-weight:700;color:var(--danger)}
+/* Notice */
+.hl-notice{display:flex;gap:var(--space-3);padding:var(--space-4) var(--space-6);border-radius:var(--radius-md);font-size:15px;line-height:24px;color:var(--ink);background:var(--surface-sunken)}
+.hl-notice__word{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;line-height:24px;white-space:nowrap}
+.hl-notice--success{background:var(--success-tint)}.hl-notice--success .hl-notice__word{color:var(--success)}
+.hl-notice--danger{background:var(--danger-tint)}.hl-notice--danger .hl-notice__word{color:var(--danger)}
+.hl-notice--warning{background:var(--warning-tint)}.hl-notice--warning .hl-notice__word{color:var(--warning)}
+.hl-notice--info{background:var(--info-tint)}.hl-notice--info .hl-notice__word{color:var(--info)}
+@media (max-width:720px){.hl-hero{grid-template-columns:1fr}.hl-hero__text{padding:var(--space-8) var(--space-6)}.hl-hero__title{font-size:40px;line-height:46px}.hl-nav{flex-wrap:wrap;gap:var(--space-4);padding:var(--space-3) var(--space-4)}.hl-nav__links{margin:0;flex-wrap:wrap;gap:var(--space-4)}}
+
+/* Přepínač nadpisů: <html data-display="sans"> (Rubik 700) nebo "sport" (Barlow Condensed 700 verzálky); výchozí je patkový Abril Fatface */
+[data-display="sans"]{--font-display:var(--font-display-sans);--display-weight:700}
+[data-display="sport"]{--font-display:var(--font-display-sport);--display-weight:700}
+[data-display="sans"] :is(.hl-hero__title,.hl-card__title,.hl-nav__brand){letter-spacing:-0.01em}
+[data-display="sport"] :is(.hl-hero__title,.hl-card__title,.hl-nav__brand){text-transform:uppercase;letter-spacing:.01em}

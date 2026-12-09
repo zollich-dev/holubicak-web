@@ -1,0 +1,1 @@
+Stejných 19 ikon jako v `assets/Ikony/`, ale ve světlé barvě `#fbfaf2` (`on-forest`) pro tmavé plochy: `forest`, fotky s tmavým překryvem a tmavé téma `les`. Názvy mají příponu `-svetla` (`terc-svetla.svg`). Pravidla a mřížka jsou stejné jako u tmavé sady.

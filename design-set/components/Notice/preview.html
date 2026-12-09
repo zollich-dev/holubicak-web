@@ -1,0 +1,10 @@
+<!-- @dsCard group="Formuláře" height=300 subtitle="Upozornění se slovem" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Mulish:wght@400;700;800&display=swap"></head><body style="margin:0;background:var(--surface)">
+<div id="r" class="hl-root" style="padding:24px"></div>
+<script>
+var H=window.React.createElement,C=window.Holubicak;
+function App(){return H("div",{style:{display:"grid",gap:12,maxWidth:560}},
+ H(C.Notice,{tone:"success"},"Zpráva byla odeslána."),H(C.Notice,{tone:"info"},"Stezka je otevřená celý rok."),
+ H(C.Notice,{tone:"warning"},"Po dešti může být terén kluzký."),H(C.Notice,{tone:"danger"},"Zprávu se nepodařilo odeslat."));}
+window.ReactDOM.createRoot(document.getElementById("r")).render(App());
+</script></body></html>

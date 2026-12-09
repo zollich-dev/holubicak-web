@@ -1,0 +1,11 @@
+<!-- @dsCard group="Obsah" height=470 subtitle="Karta aktuality" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Mulish:wght@400;700;800&display=swap"></head><body style="margin:0;background:var(--surface)">
+<div id="r" class="hl-root" style="padding:24px"></div>
+<script>
+var H=window.React.createElement,C=window.Holubicak;
+function App(){return H("div",{style:{display:"grid",gridTemplateColumns:"repeat(3,minmax(0,1fr))",gap:24}},
+ H(C.Card,{href:"#",image:"/_blob/36c6cbacca64f5daf8a32f28bd0dad4d",contain:true,kicker:"Aktuality",title:"Zimní holubi",meta:"7. prosince"},"Odznak pro zimní sezónu."),
+ H(C.Card,{href:"#",image:"/_blob/afedf4a8744b258deac2d29127f257cc",contain:true,kicker:"Aktuality",title:"Jarní holubi",meta:"Jaro"},"Odznak pro jarní sezónu."),
+ H(C.Card,{href:"#",image:"/_blob/d1e94d7014c1a51022b304c90d53a66a",contain:true,kicker:"Aktuality",title:"Podzimní holubi",meta:"Podzim"},"Odznak pro podzimní sezónu."));}
+window.ReactDOM.createRoot(document.getElementById("r")).render(App());
+</script></body></html>

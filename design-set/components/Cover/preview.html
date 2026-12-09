@@ -1,0 +1,29 @@
+<!-- @dsCard height=320 -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Mulish:wght@400&display=swap">
+<style>
+html,body{margin:0}
+.c{position:relative;width:960px;height:320px;background:var(--surface);overflow:hidden}
+.c svg{position:absolute;left:0;top:0}
+.slab{fill:var(--ink)}.leaf{fill:var(--leaf)}.orange{fill:var(--orange)}
+.r1{fill:var(--lime)}.r2{fill:var(--ink)}.r3{fill:var(--leaf)}.r4{fill:var(--ink)}.r5{fill:var(--amber)}
+.t{position:absolute;left:48px;bottom:40px;width:440px}
+.n{margin:0;font-family:var(--font-display);font-size:84px;line-height:.95;font-weight:400;color:var(--ink)}
+.s{margin:8px 0 0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)}
+</style></head><body>
+<div class="c">
+<svg width="960" height="320" viewBox="0 0 960 320" aria-hidden="true">
+<!-- blocks: ink 320x320 slab (x480-800), leaf 160x160 (space-8 x5), orange 160x160 at right edge
+     arrangement: one tall slab with two satellite blocks stacked on its right edge, bleeding to the top and bottom
+     pattern: literal motif – a 3D archery target (concentric rings) built from radius-round discs; chosen because the trail is a 3D archery course
+     steps/radii: ring radii 140/108/76/44/16 (step 32 = space-8), discs = radius-round -->
+<rect class="slab" x="480" y="0" width="320" height="320"/>
+<rect class="leaf" x="800" y="0" width="160" height="160"/>
+<rect class="orange" x="800" y="160" width="160" height="160"/>
+<circle class="r1" cx="800" cy="160" r="140"/>
+<circle class="r2" cx="800" cy="160" r="108"/>
+<circle class="r3" cx="800" cy="160" r="76"/>
+<circle class="r4" cx="800" cy="160" r="44"/>
+<circle class="r5" cx="800" cy="160" r="16"/>
+</svg>
+<div class="t"><h1 class="n">Holubičák</h1><p class="s">Dobří holubi se vracejí !!!</p></div>
+</div></body></html>
