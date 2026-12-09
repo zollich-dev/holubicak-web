@@ -105,11 +105,6 @@ nav{position:sticky;top:0;z-index:50;background:rgba(253,250,243,.85);backdrop-f
 .tag{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:var(--lime-soft);color:var(--forest)}
 .tag.full{background:#fde5d8;color:var(--clay-dark)}
 .event .btn{margin-top:auto;align-self:flex-start;padding:11px 22px;font-size:.88rem}
-.countdown{display:flex;gap:12px;margin:6px 0 8px}
-.countdown div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 0;min-width:64px;text-align:center}
-.countdown b{display:block;font-family:'Fraunces',serif;font-size:1.5rem;color:var(--lime)}
-.countdown span{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;opacity:.75}
-
 /* ČÍSLA */
 .numbers{background:linear-gradient(135deg,var(--sand) 0%,var(--cream) 100%)}
 .numbers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:40px}
@@ -256,12 +251,6 @@ footer a{color:var(--lime);text-decoration:none}
         <div class="date"><span class="cal">14.<br>ČVN</span> 14. června 2026 · Stezka Holubičák</div>
         <h3>Memoriál Jana Holuba — 3D závod</h3>
         <div class="meta"><span>👥 82 přihlášeno / 120 míst</span><span>🏆 PP &amp; kategorie od mladšího žactva</span></div>
-        <div class="countdown" id="countdown">
-          <div><b>--</b><span>dní</span></div>
-          <div><b>--</b><span>hod</span></div>
-          <div><b>--</b><span>min</span></div>
-          <div><b>--</b><span>sek</span></div>
-        </div>
         <a class="btn btn-primary" href="#">Přihlásit se</a>
       </article>
       <article class="event">
@@ -498,17 +487,7 @@ if (next) {
     ' (' + next.reason + ')';
 }
 
-/* Countdown na nejbližší závod */
-const race = new Date('2026-06-14T08:00:00');
-function tick() {
-  const diff = race - new Date();
-  if (diff <= 0) return;
-  const d = Math.floor(diff / 864e5), h = Math.floor(diff % 864e5 / 36e5),
-        m = Math.floor(diff % 36e5 / 6e4), s = Math.floor(diff % 6e4 / 1e3);
-  const boxes = document.querySelectorAll('#countdown b');
-  [d, h, m, s].forEach((v, i) => boxes[i].textContent = String(v).padStart(2, '0'));
-}
-tick(); setInterval(tick, 1000);
+
 </script>
 </body>
 </html>
